@@ -11,7 +11,7 @@ export default function Navbar() {
   return (
     <header className="w-full absolute top-0 left-0 z-50">
       {/* Top Bar */}
-      <div className="bg-[#111] border-b border-gray-800 text-gray-400 text-xs py-3 px-8 flex justify-between items-center hidden md:flex">
+      <div className="bg-[#111] border-b border-gray-800 text-gray-400 text-xs py-3 px-8 hidden md:flex justify-between items-center">
         <div className="flex items-center gap-6">
           <div className="flex items-center gap-2">
             <Clock size={14} className="text-[#b69d7b]" />
@@ -19,7 +19,7 @@ export default function Navbar() {
           </div>
           <div className="flex items-center gap-2">
             <Phone size={14} className="text-[#b69d7b]" />
-            <span>(04) 491 570 110</span>
+            <span>+94 77 297 7918</span>
           </div>
         </div>
         <div className="flex items-center gap-4">
